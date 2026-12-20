@@ -37,9 +37,33 @@ footer p { margin:.3em 0; }
   .cover { width:220px; } h1 { font-size:38px; } .subtitle { font-size:22px; }
   .buttons { justify-content:center; } .pair { grid-template-columns:1fr; }
 }
-.places { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; text-align:left; }
+.places { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; text-align:left; }
 .place { display:block; padding:20px; border:1px solid var(--gold); background:var(--panel); text-decoration:none; color:var(--cream); }
 .place strong { display:block; color:var(--pale); font-size:22px; margin-bottom:6px; }
 .place span { font-size:16px; }
 .place:hover, .place:focus { background:#2e2340; }
 @media (max-width:720px) { .places { grid-template-columns:1fr; } }
+
+/* ---------- reading pages ---------- */
+.site-bar { max-width:720px; margin:0 auto; padding:18px 24px; display:flex; justify-content:space-between;
+  align-items:center; font-size:16px; letter-spacing:.06em; }
+.site-bar a { color:var(--gold); text-decoration:none; display:flex; align-items:center; gap:10px; }
+.site-bar a:hover, .site-bar a:focus { color:var(--pale); }
+.chapter { max-width:720px; padding:8px 24px 24px; }
+.chapter h1 { font-size:40px; margin:.2em 0 .6em; }
+.chapter article { font-size:20px; line-height:1.8; }
+.chapter article p { margin:0 0 1.1em; }
+.chapter .break { text-align:center; color:var(--gold); margin:1.6em 0; }
+.chapter-nav { display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:center;
+  padding:14px 0; margin:18px 0; border-top:1px solid #3a2d4a; border-bottom:1px solid #3a2d4a; font-size:16px; }
+.chapter-nav a { color:var(--pale); text-decoration:none; }
+.chapter-nav a:hover, .chapter-nav a:focus { text-decoration:underline; }
+.chapter-nav .next { text-align:right; }
+.lead { font-style:italic; font-size:20px; }
+.contents { list-style:none; padding:0; margin:1.5em 0; }
+.contents li { border-bottom:1px solid #3a2d4a; }
+.contents a { display:block; padding:14px 4px; color:var(--cream); text-decoration:none; font-size:20px; }
+.contents a span { display:block; color:var(--gold); font-size:14px; letter-spacing:.12em; text-transform:uppercase; }
+.contents a:hover, .contents a:focus { background:var(--panel); color:var(--pale); }
+.next-note { font-style:italic; text-align:center; color:#cbbfa6; }
+@media (max-width:720px) { .chapter h1 { font-size:30px; } .chapter article { font-size:18px; } }
