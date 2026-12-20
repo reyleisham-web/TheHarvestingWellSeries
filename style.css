@@ -37,3 +37,9 @@ footer p { margin:.3em 0; }
   .cover { width:220px; } h1 { font-size:38px; } .subtitle { font-size:22px; }
   .buttons { justify-content:center; } .pair { grid-template-columns:1fr; }
 }
+.places { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; text-align:left; }
+.place { display:block; padding:20px; border:1px solid var(--gold); background:var(--panel); text-decoration:none; color:var(--cream); }
+.place strong { display:block; color:var(--pale); font-size:22px; margin-bottom:6px; }
+.place span { font-size:16px; }
+.place:hover, .place:focus { background:#2e2340; }
+@media (max-width:720px) { .places { grid-template-columns:1fr; } }
