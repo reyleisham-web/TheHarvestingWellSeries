@@ -1,7 +1,10 @@
+/* Lora, an open-licensed book font (see fonts/OFL.txt), stored here so nothing is fetched from elsewhere */
+@font-face { font-family:"Lora"; src:url("fonts/lora.woff2") format("woff2"); font-style:normal; font-weight:400 700; font-display:swap; }
+@font-face { font-family:"Lora"; src:url("fonts/lora-italic.woff2") format("woff2"); font-style:italic; font-weight:400 700; font-display:swap; }
 :root { --gold:#d9b160; --pale:#f6d98a; --cream:#f3ead2; --bg:#14101c; --panel:#221a2e; }
 * { box-sizing: border-box; }
 body { margin:0; background: radial-gradient(ellipse at 50% 0, #2a2038 0, var(--bg) 60%) fixed var(--bg);
-  color:var(--cream); font:18px/1.65 Georgia, "Times New Roman", serif; }
+  color:var(--cream); font:18px/1.65 "Lora", Georgia, "Times New Roman", serif; }
 img { max-width:100%; height:auto; display:block; }
 a { color:var(--pale); }
 h1, h2, .eyebrow, .subtitle, .byline, strong { font-weight:normal; }
